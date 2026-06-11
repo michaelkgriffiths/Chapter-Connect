@@ -1,0 +1,30 @@
+Name
+Email
+Preferred Phone
+Office
+Organization
+James Hill III	treysspotify23@gmail.com	(469) 992-7337	Grand Treasurer- Undergraduate/Chapter	Pi-Epsilon
+Angel A. Martinez	angelmart2401@gmail.com	(346) 213-2397	Grand Scribe- Undergraduate/Chapter	Pi-Epsilon
+Elijah E. Foster	efoster4@cougarnet.uh.edu	(281) 914-1470	Grand Procurator- Undergraduate/Chapter	Pi-Epsilon
+Parsa S. Tchamanzar	parsatchamanzar@icloud.com	(281) 210-9187	Grand Master of Ceremonies- Undergraduate/Chapter	Pi-Epsilon
+Daniel J. Thomas	danielthomas2004@gmail.com	(469) 919-4010	Grand Master- Undergraduate/Chapter	Pi-Epsilon
+Alex Naum	alexnaum011@gmail.com	832-655-7653	Rush Chair	Pi-Epsilon
+Michael K. Griffiths	michaelkgriffiths@gmail.com	(337) 936-3774	District Grand Master	
+Brennan M. Miller	bmiller.kappasigma.siue@gmail.com	(225) 931-4420	Assistant District Grand Master	
+Tyler James Daigle	tylerdaigle97@gmail.com	3378024657	Assistant District Grand Master	
+Ian J. Landry	ianlandry7@yahoo.com	(504) 428-9594	Assistant District Grand Master	
+Tyron J. McLemore	mclemoretyron@gmail.com	5045754633	Assistant District Grand Master	
+Michael T. Walther	michaelwalther12@yahoo.com	(281) 974-6374	Assistant Alumnus Advisor	Pi-Epsilon
+Caleb M. Prince	cprince1020@gmail.com	(713) 492-8227	Alumnus Advisor	Pi-Epsilon
+Eriq-Javon Williams	eriqjavon@yahoo.com	(936) 714-3234	Assistant Alumnus Advisor	Pi-Epsilon
+William M. Griffiths	mattgriffithsksig@gmail.com	(337) 377-9418	Assistant District Grand Master	
+Kristian B. Griffiths	kristianbgriffiths@gmail.com	(337) 377-9423	Assistant District Grand Master	
+Breland M. Cook	brelandcook@gmail.com	(337) 936-3186	Assistant District Grand Master	
+Austin W. Ingram	austin.ingram2002@yahoo.com	(337) 561-2821	Assistant Alumnus Advisor	Pi-Epsilon
+Max G. Suarez	max.suarez10@gmail.com	(832) 373-1772	Assistant Alumnus Advisor	Pi-Epsilon
+Ethan J. Hribek	ethanhribek@gmail.com	(979) 966-8070	Assistant Alumnus Advisor	Pi-Epsilon
+Jesus D. Dominguez	dominguez.jesus23@icloud.com	(970) 485-3083	Assistant Alumnus Advisor	Pi-Epsilon
+Navid Hosseini	nhosseinimbox@gmail.com	832-670-1000	A Greater Cause Chair	Pi-Epsilon
+Timothy W. Floyd	floydtim24@yahoo.com	2543193609	Alumnus Advisor	Pi-Epsilon
+Jose A. Gonzalez Aparicio	aparicio.armando18@gmail.com	5712985896	Assistant Alumnus Advisor	Pi-Epsilon
+Caleb M. Prince	cprince1020@gmail.com	(713) 492-8227	Assistant Alumnus Advisor	Pi-Epsilon

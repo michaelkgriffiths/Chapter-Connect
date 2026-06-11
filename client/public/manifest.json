@@ -1,0 +1,21 @@
+{
+  "name": "Kappa Sigma District Portal",
+  "short_name": "KS Portal",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "theme_color": "#1a5632",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "start_url": "/"
+}

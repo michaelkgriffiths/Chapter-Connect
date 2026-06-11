@@ -1,0 +1,10 @@
+- [District officer session identity](district-officer-session.md) — district officers have no chapterId, and their districtId was historically null in session; scope features off it carefully.
+- [kappasigma.org site-crawl config](kappasigma-site-crawl.md) — WP site split into main (exclude blog) + blog (include) AI sources; site-crawl supports exclude/include/seed sitemaps.
+- [kappasig record-page extractor reuse](kappasig-detail-extractor.md) — scrapeFaceDetailUrls works on ANY kappasig.net record page; it drops Account.Name + compound addresses (reassemble from sub-fields).
+- [docx→pdf / combined PDFs](docx-to-pdf-on-replit.md) — no LibreOffice on Replit; use mammoth(.docx→HTML)+puppeteer(one combined HTML→single PDF), no merge lib.
+- [Colony roadmap approval flow](colony-roadmap-approval.md) — operational items use submit→accept two-step; staff (admin/SEC/district, NOT chapter officers) accept; server isStaff must mirror client canAccept.
+- [kappasig account detail page DOM](kappasig-account-detail-page.md) — the chapter account page (?isdtp=p1) is the classic td.labelCol/td.dataCol detail table, not a Lightning layout; lookups are <a> links.
+- [drizzle-kit push is interactive](drizzle-kit-push-interactive.md) — needs a TTY, can offer a false "rename from sessions" choice for new tables; create simple tables via raw SQL instead.
+- [Git pane PUSH_REJECTED red herring](replit-git-pane-push-rejected.md) — generic "remote has commits" error often masks GitHub's 100MB file limit; push clean snapshot via connector token + commit-tree plumbing.
+- [Roster name matching](roster-name-matching.md) — link scraped kappasig rows to chapter_members by contact id, then name ONLY when exactly one member normalizes to it (never auto-assign ambiguous duplicates).
+- [Media reviewer scope](media-reviewer-scope.md) — Spotlight→media reviewers = System Admins/SEC + designated Communications Commission only; do NOT broaden to all commissioners.

@@ -1,0 +1,29 @@
+Name
+Email
+Preferred Phone
+Office
+Organization
+Landon C. Domingue	ldomingue@mcneese.edu	(337) 563-1667	Grand Master of Ceremonies- Undergraduate/Chapter	Theta-Rho
+Michael K. Griffiths	michaelkgriffiths@gmail.com	(337) 936-3774	District Grand Master	
+Brennan M. Miller	bmiller.kappasigma.siue@gmail.com	(225) 931-4420	Assistant District Grand Master	
+Tyler James Daigle	tylerdaigle97@gmail.com	3378024657	Assistant District Grand Master	
+Ian J. Landry	ianlandry7@yahoo.com	(504) 428-9594	Assistant District Grand Master	
+Tyron J. McLemore	mclemoretyron@gmail.com	5045754633	Assistant District Grand Master	
+William M. Griffiths	mattgriffithsksig@gmail.com	(337) 377-9418	Assistant District Grand Master	
+Kristian B. Griffiths	kristianbgriffiths@gmail.com	(337) 377-9423	Assistant District Grand Master	
+Breland M. Cook	brelandcook@gmail.com	(337) 936-3186	Assistant District Grand Master	
+Patrick M. Comeaux	patrickcomeaux2000@gmail.com	(337) 998-1329	Alumnus Advisor	Theta-Rho
+Evan L. LeBouef	evanlebouef@yahoo.com	(337) 912-8661	Assistant Alumnus Advisor	Theta-Rho
+Beau T. Dobson	beau.dobson@yahoo.com	(337) 853-3012	Assistant Alumnus Advisor	Theta-Rho
+John M. Downer	johndowner1@yahoo.com	(337) 496-6189	Assistant Alumnus Advisor	Theta-Rho
+Chandler A. Bourque	chandlerbourque@icloud.com	(225) 253-9674	Assistant Alumnus Advisor	Theta-Rho
+Blake A. Fontenot	10blake12@gmail.com	(337) 515-8847	Grand Scribe- Undergraduate/Chapter	Theta-Rho
+Malachi E. Billingsley	malachibillingsley@gmail.com	(318) 505-3178	Assistant Alumnus Advisor	Theta-Rho
+Louis G. Gilley	lgilley3@mcneese.edu	(337) 309-7752	Grand Master- Undergraduate/Chapter	Theta-Rho
+Ethan P. Moss	emoss1@mcneese.edu	(337) 888-6842	Grand Treasurer- Undergraduate/Chapter	Theta-Rho
+Cole R. Ingram	cingram1@mcneese.edu	(337) 945-4965	Grand Procurator- Undergraduate/Chapter	Theta-Rho
+Julius L. Verret	juliusverret2003@gmail.com	(337) 661-4803	Conductor	Theta-Rho
+Ethan P. Moss	emoss1@mcneese.edu	(337) 888-6842	Assistant Grand Treasurer	Theta-Rho
+Alec B. McCain	alecmccain22@gmail.com	(337) 302-4201	Champion Quest (Rush) Chairman	Theta-Rho
+Blake A. Fontenot	10blake12@gmail.com	(337) 515-8847	Assistant Grand Scribe	Theta-Rho
+Anthony J. Mayo	bullet.antono@gmail.com	(337) 853-1213	A Greater Cause Chair	Theta-Rho

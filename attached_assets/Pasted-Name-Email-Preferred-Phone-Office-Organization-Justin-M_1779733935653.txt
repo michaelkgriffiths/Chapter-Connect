@@ -1,0 +1,26 @@
+Name
+Email
+Preferred Phone
+Office
+Organization
+Justin M. Hamrick	justin.hamrick313@gmail.com	(985) 226-9911	Grand Master of Ceremonies- Undergraduate/Chapter	Pi-Alpha
+Michael K. Griffiths	michaelkgriffiths@gmail.com	(337) 936-3774	District Grand Master	
+Brennan M. Miller	bmiller.kappasigma.siue@gmail.com	(225) 931-4420	Assistant District Grand Master	
+Tyler James Daigle	tylerdaigle97@gmail.com	3378024657	Assistant District Grand Master	
+Ian J. Landry	ianlandry7@yahoo.com	(504) 428-9594	Assistant District Grand Master	
+Tyron J. McLemore	mclemoretyron@gmail.com	5045754633	Assistant District Grand Master	
+Dylan M. Cardinale	dylancardinale123@gmail.com	(504) 920-0808	Alumnus Advisor	Pi-Alpha
+Austin J. Williams	austinjoseph523@gmail.com	3377189973	Assistant Alumnus Advisor	Pi-Alpha
+John A. Orgeron	johnorgeron12@gmail.com	(337) 275-0101	Assistant Alumnus Advisor	Pi-Alpha
+Brayden J. Breaux	brayden.breaux@yahoo.com	(337) 304-8409	Assistant Alumnus Advisor	Pi-Alpha
+William M. Griffiths	mattgriffithsksig@gmail.com	(337) 377-9418	Assistant District Grand Master	
+Kristian B. Griffiths	kristianbgriffiths@gmail.com	(337) 377-9423	Assistant District Grand Master	
+Breland M. Cook	brelandcook@gmail.com	(337) 936-3186	Assistant District Grand Master	
+Clayton W. Baden	claytonbaden@gmail.com	(318) 955-3202	Grand Master- Undergraduate/Chapter	Pi-Alpha
+Michael A. Kramer	lucasgrem05@gmail.com	(318) 451-4682	Grand Procurator- Undergraduate/Chapter	Pi-Alpha
+Justin M. Hamrick	justin.hamrick313@gmail.com	(985) 226-9911	A Greater Cause Chair	Pi-Alpha
+Jackson P. Reed	jacksonreed978@gmail.com	(337) 831-5990	Grand Scribe- Undergraduate/Chapter	Pi-Alpha
+Jeremy M. Reyes	reyes.jeremy00@gmail.com	5046154118	Assistant Alumnus Advisor	Pi-Alpha
+Julius L. Verret	juliusverret2003@gmail.com	(337) 661-4803	Assistant Alumnus Advisor	Pi-Alpha
+Evan R. McFarland	ewalton001@lsua.edu	(318) 348-5240	Grand Treasurer- Undergraduate/Chapter	Pi-Alpha
+William A. Isom	williamisom22@gmail.com	(318) 753-2185	Assistant Grand Treasurer	Pi-Alpha

@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: 'Outfit', sans-serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+
+  /* Kappa Sigma: Emerald Green #1a5632, Scarlet Red #aa182c, White #f1f1f1 */
+  --background: 0 0% 98%;
+  --foreground: 150 54% 22%;
+  
+  /* Emerald Green as primary */
+  --primary: 150 54% 22%;
+  --primary-foreground: 0 0% 100%;
+  
+  --secondary: 150 15% 94%;
+  --secondary-foreground: 150 54% 22%;
+  
+  --muted: 150 10% 94%;
+  --muted-foreground: 150 20% 35%;
+  
+  /* Scarlet Red for accent/selections */
+  --accent: 353 73% 40%;
+  --accent-foreground: 0 0% 100%;
+  
+  /* Scarlet Red for destructive */
+  --destructive: 353 73% 40%;
+  --destructive-foreground: 0 0% 100%;
+
+  --border: 150 15% 85%;
+  --input: 150 15% 85%;
+  --ring: 353 73% 40%;
+  --radius: 0.75rem;
+  
+  /* Solid popover background - no transparency */
+  --popover: 0 0% 100%;
+  --popover-foreground: 150 54% 22%;
+  
+  /* Card background */
+  --card: 0 0% 100%;
+  --card-foreground: 150 54% 22%;
+}
+
+.dark {
+  /* Kappa Sigma Dark Mode */
+  --background: 150 30% 8%;
+  --foreground: 0 0% 95%;
+  
+  /* Emerald Green - lighter for dark mode */
+  --primary: 150 45% 35%;
+  --primary-foreground: 0 0% 100%;
+  
+  --secondary: 150 20% 15%;
+  --secondary-foreground: 0 0% 95%;
+  
+  --muted: 150 15% 15%;
+  --muted-foreground: 150 10% 60%;
+  
+  /* Scarlet Red for accent/selections */
+  --accent: 353 73% 50%;
+  --accent-foreground: 0 0% 100%;
+  
+  /* Scarlet Red for destructive */
+  --destructive: 353 73% 50%;
+  --destructive-foreground: 0 0% 100%;
+  
+  --border: 150 15% 20%;
+  --input: 150 15% 20%;
+  --ring: 353 73% 50%;
+  
+  /* Solid popover background - no transparency */
+  --popover: 150 25% 12%;
+  --popover-foreground: 0 0% 95%;
+  
+  /* Card background */
+  --card: 150 25% 12%;
+  --card-foreground: 0 0% 95%;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: var(--font-body);
+  }
+  
+  ::selection {
+    background-color: hsl(47 100% 50% / 0.4);
+    color: hsl(150 54% 15%);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    @apply font-bold tracking-tight text-foreground;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white dark:bg-slate-900 border border-border shadow-xl;
+  }
+  
+  .card-hover {
+    @apply transition-all duration-300 hover:shadow-lg hover:-translate-y-1 hover:border-primary/20;
+  }
+}

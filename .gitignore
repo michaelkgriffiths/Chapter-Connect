@@ -1,0 +1,9 @@
+node_modules
+dist
+.DS_Store
+server/public
+vite.config.ts.*
+*.tar.gz
+
+# Oversized file — exceeds GitHub's 100MB limit, kept locally only
+attached_assets/Brandbook_&_StyleGuide_2024_Finalized_1767911316637.pdf
